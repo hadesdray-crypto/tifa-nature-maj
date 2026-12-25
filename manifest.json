@@ -1,13 +1,10 @@
 {
- "version": "1.9.1",
- "versionCode": 17,
+ "version": "1.9.2",
+ "versionCode": 18,
  "date": "2026-12-25",
  "minNative": 1,
  "changes": [
-  "« Ma plante est malade » : la photo est maintenant lue directement sur le téléphone, sans compte ni connexion. L'application entoure la partie abîmée, donne la cause la plus probable et ce qu'il faut faire.",
-  "Vous pouvez toucher la partie abîmée sur la photo pour la montrer à l'application.",
-  "Option facultative : un deuxième avis avec Gemini, avec votre compte Google gratuit. Tout est expliqué étape par étape.",
-  "Les causes les plus courantes passent devant les maladies rares."
+  "Nouvel encart « Améliorations à apporter », en bas de l'accueil et dans Réglages : écrire ses idées, les garder, les ranger et les envoyer."
  ],
  "files": [
   {
@@ -177,13 +174,18 @@
   },
   {
    "path": "index.html",
-   "sha256": "ee6393a9f3602e6ae8c77d4772af6c0cda73b07859e640ed4b148bd584d5c62a",
-   "size": 5958
+   "sha256": "642e5723daaa5013b4c90853e114a33fed61a8ea1a834c314d64a0eb603b15b4",
+   "size": 6002
+  },
+  {
+   "path": "js/ameliorations.js",
+   "sha256": "8163f5219275a13c5c91872a86c103378f18a92be87344b614ed512cb61b8923",
+   "size": 13285
   },
   {
    "path": "js/app.js",
-   "sha256": "4f2380f76eae23d618820850d28c7594791390a462d5ccd342dd0e004c743a22",
-   "size": 7666
+   "sha256": "62a0f71f5d09b9828feda5920e1f28ce48c8e6223d87f319a1e59b4aa0c405d0",
+   "size": 7723
   },
   {
    "path": "js/assiette.js",
@@ -207,7 +209,7 @@
   },
   {
    "path": "js/config.js",
-   "sha256": "ec9f232d68627df74fe8ecbea3a001cb04aa3aafe922eb91d8a95c2717ef7e3d",
+   "sha256": "df93a92c05801e8a578b6ddb632b06c6ca961f294f39cbabba8e2335bd6fc48c",
    "size": 1340
   },
   {
@@ -312,8 +314,8 @@
   },
   {
    "path": "js/pages.js",
-   "sha256": "b452b87279d4a724c017f1f67318e0ca7b16ffe834a750aaf2fce11671f63f64",
-   "size": 24980
+   "sha256": "eda2f124657e168b7dc647af16e6ba9f1ee849928eed8f640d16ee4e664413b5",
+   "size": 25869
   },
   {
    "path": "js/planning.js",
