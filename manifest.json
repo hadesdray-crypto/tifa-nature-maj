@@ -1,11 +1,12 @@
 {
- "version": "1.9.0",
- "versionCode": 16,
+ "version": "1.9.1",
+ "versionCode": 17,
  "date": "2026-12-25",
  "minNative": 1,
  "changes": [
   "« Ma plante est malade » : la photo est maintenant lue directement sur le téléphone, sans compte ni connexion. L'application entoure la partie abîmée, donne la cause la plus probable et ce qu'il faut faire.",
   "Vous pouvez toucher la partie abîmée sur la photo pour la montrer à l'application.",
+  "Option facultative : un deuxième avis avec Gemini, avec votre compte Google gratuit. Tout est expliqué étape par étape.",
   "Les causes les plus courantes passent devant les maladies rares."
  ],
  "files": [
@@ -176,8 +177,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "04d1b584926490d24c1647ad845deae5ad8aefe58d5a8dc2c1072a84daeb729f",
-   "size": 5921
+   "sha256": "ee6393a9f3602e6ae8c77d4772af6c0cda73b07859e640ed4b148bd584d5c62a",
+   "size": 5958
   },
   {
    "path": "js/app.js",
@@ -206,7 +207,7 @@
   },
   {
    "path": "js/config.js",
-   "sha256": "eaba8e3585abbfbefb842ebea6ac4cf7434c5b06c965d33b41f83546c1a443c3",
+   "sha256": "ec9f232d68627df74fe8ecbea3a001cb04aa3aafe922eb91d8a95c2717ef7e3d",
    "size": 1340
   },
   {
@@ -216,8 +217,8 @@
   },
   {
    "path": "js/diag.js",
-   "sha256": "863326022a7fd116c46a9d8dc3567a82502355ab3dae5d1b60bea69fa5c4b7c1",
-   "size": 24013
+   "sha256": "54ac27330dfcc9fea8f735e5e6f38603fb6a5c5841fca611b03144d27ce639b5",
+   "size": 24071
   },
   {
    "path": "js/dossier.js",
@@ -238,6 +239,11 @@
    "path": "js/feuille.js",
    "sha256": "623f93cba76324713f866a3893f51cb6723b66055536cb807819f71cc3dc9334",
    "size": 59580
+  },
+  {
+   "path": "js/gemini.js",
+   "sha256": "fcd0b6b65ccc205ae4db68bee746c4becb63da019b214ade06e087f3255c17c4",
+   "size": 11439
   },
   {
    "path": "js/gestes.js",
@@ -306,8 +312,8 @@
   },
   {
    "path": "js/pages.js",
-   "sha256": "5a7072b4cae89979b5b5d51bf57f8480e984ee37a73ca2aecda4d6cdee3a49b4",
-   "size": 24857
+   "sha256": "b452b87279d4a724c017f1f67318e0ca7b16ffe834a750aaf2fce11671f63f64",
+   "size": 24980
   },
   {
    "path": "js/planning.js",
