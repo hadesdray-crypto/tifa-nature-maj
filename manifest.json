@@ -1,10 +1,12 @@
 {
- "version": "1.8.2",
- "versionCode": 15,
- "date": "2026-12-22",
+ "version": "1.9.0",
+ "versionCode": 16,
+ "date": "2026-12-25",
  "minNative": 1,
  "changes": [
-  "Les mises à jour arrivent plus sûrement."
+  "« Ma plante est malade » : la photo est maintenant lue directement sur le téléphone, sans compte ni connexion. L'application entoure la partie abîmée, donne la cause la plus probable et ce qu'il faut faire.",
+  "Vous pouvez toucher la partie abîmée sur la photo pour la montrer à l'application.",
+  "Les causes les plus courantes passent devant les maladies rares."
  ],
  "files": [
   {
@@ -174,8 +176,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "2e1ac8ba1741993dadefe020894134ab904f7bf817da5fb2397b89df09178cea",
-   "size": 5880
+   "sha256": "04d1b584926490d24c1647ad845deae5ad8aefe58d5a8dc2c1072a84daeb729f",
+   "size": 5921
   },
   {
    "path": "js/app.js",
@@ -204,7 +206,7 @@
   },
   {
    "path": "js/config.js",
-   "sha256": "b33ac7370d3ae64d9a7953ee555fb2cd5fb8e2288beae0e454a010105c9fdbb6",
+   "sha256": "eaba8e3585abbfbefb842ebea6ac4cf7434c5b06c965d33b41f83546c1a443c3",
    "size": 1340
   },
   {
@@ -214,8 +216,8 @@
   },
   {
    "path": "js/diag.js",
-   "sha256": "95774d5698ebe2e3d18d40710673324e0a7455ff4387394eb894f320ed7649a2",
-   "size": 17697
+   "sha256": "863326022a7fd116c46a9d8dc3567a82502355ab3dae5d1b60bea69fa5c4b7c1",
+   "size": 24013
   },
   {
    "path": "js/dossier.js",
@@ -244,8 +246,8 @@
   },
   {
    "path": "js/identify.js",
-   "sha256": "77693dbf6e9e17495b5b1169903fac65f874a4741f85507110b8ecf9745ceb33",
-   "size": 12560
+   "sha256": "1a2583d827ecf8df12a8d912222760265d6f74ebb159eb502fbe1be63ef5fcee",
+   "size": 12592
   },
   {
    "path": "js/insectes.js",
@@ -276,6 +278,11 @@
    "path": "js/licence.js",
    "sha256": "8608f034872f26d629826af73270dc66a025b11f4d27550bd04cdf68e8f089af",
    "size": 6491
+  },
+  {
+   "path": "js/lire-photo.js",
+   "sha256": "1bbc0e3446444d71b3080c9a2f82b6ec66972b5ec4d81148fec29976fc3f34ab",
+   "size": 6263
   },
   {
    "path": "js/meteo.js",
