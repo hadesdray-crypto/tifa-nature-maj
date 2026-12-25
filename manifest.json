@@ -1,10 +1,12 @@
 {
- "version": "1.9.2",
- "versionCode": 18,
+ "version": "1.10.0",
+ "versionCode": 19,
  "date": "2026-12-25",
  "minNative": 1,
  "changes": [
-  "Nouvel encart « Améliorations à apporter », en bas de l'accueil et dans Réglages : écrire ses idées, les garder, les ranger et les envoyer."
+  "« Ma plante est malade » : la photo est maintenant reconnue sur votre téléphone, sans connexion, avec la cause la plus probable, les 3 choses à faire et de quoi vérifier.",
+  "Une photo floue, trop sombre ou sans plante est signalée, avec la façon de la refaire.",
+  "14 nouvelles fiches de maladies, avec leurs sources."
  ],
  "files": [
   {
@@ -133,9 +135,24 @@
    "size": 67034
   },
   {
+   "path": "data/maladies-photo.js",
+   "sha256": "238a289b3afb05d1fb1f7f8b4ad25df49658fc860d6040c24fece507b7644539",
+   "size": 16241
+  },
+  {
    "path": "data/maladies.js",
    "sha256": "a3d471d508a833ce4cf2a91b5e1798a10ec0ed025b2393050912eea4dab53fda",
    "size": 49252
+  },
+  {
+   "path": "data/modele-LICENCES.txt",
+   "sha256": "f75a56cfb4187001e4110f8633dfa37a3b0b23e7b77668564258f7c4f3edbaed",
+   "size": 1131
+  },
+  {
+   "path": "data/modele-feuille.js",
+   "sha256": "37052f0029a295e6612c551c619306fb37a75d0a022f056b2609fb94fbff4c8c",
+   "size": 4735249
   },
   {
    "path": "data/plantes-deco.js",
@@ -174,8 +191,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "642e5723daaa5013b4c90853e114a33fed61a8ea1a834c314d64a0eb603b15b4",
-   "size": 6002
+   "sha256": "e64c37d32b7dd452fb9f0de19101f154d7707e3589b9d29f30d07b49dc29ce5e",
+   "size": 6124
   },
   {
    "path": "js/ameliorations.js",
@@ -194,8 +211,8 @@
   },
   {
    "path": "js/assistant.js",
-   "sha256": "321dda343ee971e099f1998aebe8a261e126ffe5b46adc300e79aba0a5fa63e6",
-   "size": 46518
+   "sha256": "b5511bad13a8f5a1756a4b70d9c432c754ea6aa5200bcff91e2cd7c8e8f6ff31",
+   "size": 46530
   },
   {
    "path": "js/calculs.js",
@@ -209,8 +226,8 @@
   },
   {
    "path": "js/config.js",
-   "sha256": "df93a92c05801e8a578b6ddb632b06c6ca961f294f39cbabba8e2335bd6fc48c",
-   "size": 1340
+   "sha256": "7f9efc88ea4ac50616075ad27dbbb805806f40a652043b2208b1a7cdc46d582c",
+   "size": 1341
   },
   {
    "path": "js/core.js",
@@ -219,8 +236,8 @@
   },
   {
    "path": "js/diag.js",
-   "sha256": "54ac27330dfcc9fea8f735e5e6f38603fb6a5c5841fca611b03144d27ce639b5",
-   "size": 24071
+   "sha256": "a4639c6605d1c19b2afcbda46bdde66aa13f0cb30bfaa6968e5a6f36ca593897",
+   "size": 29766
   },
   {
    "path": "js/dossier.js",
@@ -298,6 +315,16 @@
    "size": 24416
   },
   {
+   "path": "js/modele-moteur.js",
+   "sha256": "4bd188964e76b54a08813c0fb84d7c0f0ad3342a2ee389422a3bf4157ad5f553",
+   "size": 5681
+  },
+  {
+   "path": "js/modele.js",
+   "sha256": "03d7693916120fbe7b8065c44209ad07e22bdaf3238b292acb39ce17879bac9b",
+   "size": 4570
+  },
+  {
    "path": "js/musique.js",
    "sha256": "974155b5ef8b446140ab693a2f585b99c3fc677d3ec8433bbaca548a3a7393a8",
    "size": 58411
@@ -361,6 +388,11 @@
    "path": "js/updater.js",
    "sha256": "fdf819182a1c267fab5798c34e07cbb23f4bc4097c9f76a41257834a22f88a2b",
    "size": 16617
+  },
+  {
+   "path": "js/verdict.js",
+   "sha256": "a68911dfb1598bf1580e2f3ed478da0dd196806767b6a5f7416295dc45d153bb",
+   "size": 6207
   },
   {
    "path": "js/voice.js",
