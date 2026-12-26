@@ -1,12 +1,15 @@
 {
- "version": "1.10.0",
- "versionCode": 19,
- "date": "2026-12-25",
+ "version": "1.11.0",
+ "versionCode": 20,
+ "date": "2026-12-26",
  "minNative": 1,
  "changes": [
-  "« Ma plante est malade » : la photo est maintenant reconnue sur votre téléphone, sans connexion, avec la cause la plus probable, les 3 choses à faire et de quoi vérifier.",
-  "Une photo floue, trop sombre ou sans plante est signalée, avec la façon de la refaire.",
-  "14 nouvelles fiches de maladies, avec leurs sources."
+  "Reconnaissance par photo toute neuve : l'application reconnaît 1 569 plantes toute seule, sans internet et sans compte, avec une photo de comparaison.",
+  "Pas sûre du résultat ? Ajoutez une deuxième photo, ou dites si la plante est dans la maison ou dehors.",
+  "Recherche par nom refaite : plus de 1 700 plantes, avec leurs autres noms, même écrits avec une faute.",
+  "Si le nom n'est pas dans l'application, elle le cherche toute seule sur internet, et l'écran dit ce qu'elle est en train de faire.",
+  "Chaque plante a sa fiche, avec ses maladies, ses insectes et ses carences, et peut être ajoutée à vos pots.",
+  "Les résultats s'affichent juste sous la case de recherche."
  ],
  "files": [
   {
@@ -90,6 +93,11 @@
    "size": 449
   },
   {
+   "path": "css/m-reconnaitre.css",
+   "sha256": "04aea22d11dad10958d171ac69d0fac76c22404db6210131ac92981bf64455d1",
+   "size": 2150
+  },
+  {
    "path": "css/m-region.css",
    "sha256": "2b3f6c01e52a7d74be8bc9efacf67cce872e16fe839f0105bab4488ae9f498c9",
    "size": 745
@@ -146,13 +154,23 @@
   },
   {
    "path": "data/modele-LICENCES.txt",
-   "sha256": "f75a56cfb4187001e4110f8633dfa37a3b0b23e7b77668564258f7c4f3edbaed",
-   "size": 1131
+   "sha256": "9226684af981bc078d0884f38ebab455115f91a73f51aad1dc54bb0ecce47264",
+   "size": 1401
   },
   {
    "path": "data/modele-feuille.js",
    "sha256": "37052f0029a295e6612c551c619306fb37a75d0a022f056b2609fb94fbff4c8c",
    "size": 4735249
+  },
+  {
+   "path": "data/modele-plantes.js",
+   "sha256": "03a886916be80eaeb93ccc4b236e6c6c810d80dd55062991d343c083c9ff6f54",
+   "size": 9420339
+  },
+  {
+   "path": "data/noms-plantes.js",
+   "sha256": "ca12fb02034ca48b2525f1812719191a1a7187fa990fc52c8b74aca86b9bac24",
+   "size": 84000
   },
   {
    "path": "data/plantes-deco.js",
@@ -191,8 +209,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "e64c37d32b7dd452fb9f0de19101f154d7707e3589b9d29f30d07b49dc29ce5e",
-   "size": 6124
+   "sha256": "4338ae7d97e5de320c2545a323f80a23f36957055b86d410cceab754e900bb7a",
+   "size": 6348
   },
   {
    "path": "js/ameliorations.js",
@@ -201,8 +219,8 @@
   },
   {
    "path": "js/app.js",
-   "sha256": "62a0f71f5d09b9828feda5920e1f28ce48c8e6223d87f319a1e59b4aa0c405d0",
-   "size": 7723
+   "sha256": "707f4333a1994cc261e91b120fad9e561cb1d989e992c75733d6ac7b9eca88c2",
+   "size": 7684
   },
   {
    "path": "js/assiette.js",
@@ -221,12 +239,17 @@
   },
   {
    "path": "js/carnet.js",
-   "sha256": "86592e08a51689601a57fbac57e18417e0d799bf19bb34d363a187bea773abd8",
+   "sha256": "b89dc9d2debffeda7b03b8ee3356d790cf04b255aa8c7f8f50028a1c2ea6bf95",
    "size": 13548
   },
   {
+   "path": "js/catalogue.js",
+   "sha256": "7647b83a338bcf15a8367c7a97a46873ff5ee6b451bba328f69479fd451170c2",
+   "size": 22989
+  },
+  {
    "path": "js/config.js",
-   "sha256": "7f9efc88ea4ac50616075ad27dbbb805806f40a652043b2208b1a7cdc46d582c",
+   "sha256": "3047446601145c907e5dd980c605dcda9f18435ce4f59d495ac5c29a3090374e",
    "size": 1341
   },
   {
@@ -236,12 +259,12 @@
   },
   {
    "path": "js/diag.js",
-   "sha256": "a4639c6605d1c19b2afcbda46bdde66aa13f0cb30bfaa6968e5a6f36ca593897",
+   "sha256": "b653f3c62b1f94556e0983cc1bc036b9964d234d6d20bdd3d06b988458e983b8",
    "size": 29766
   },
   {
    "path": "js/dossier.js",
-   "sha256": "e5e56e5fa10b6b34072bf4d5f62cf21cb9c6e67a9be50f99438df322b2671b02",
+   "sha256": "2ee189f7914ac8d80d5ee8933a011e17c2db93d286e625ca870e5db6dc99f4ad",
    "size": 47685
   },
   {
@@ -256,8 +279,8 @@
   },
   {
    "path": "js/feuille.js",
-   "sha256": "623f93cba76324713f866a3893f51cb6723b66055536cb807819f71cc3dc9334",
-   "size": 59580
+   "sha256": "664e117d8567bcdcb5d4ec3f233abacb9b80ddca585b706eb2afbaf81e6a3c00",
+   "size": 59635
   },
   {
    "path": "js/gemini.js",
@@ -271,8 +294,8 @@
   },
   {
    "path": "js/identify.js",
-   "sha256": "1a2583d827ecf8df12a8d912222760265d6f74ebb159eb502fbe1be63ef5fcee",
-   "size": 12592
+   "sha256": "82fba43162af85e3e1dec84c537b8a2cb2a04c28f3770026d54e3ee6c6b85c82",
+   "size": 21224
   },
   {
    "path": "js/insectes.js",
@@ -281,7 +304,7 @@
   },
   {
    "path": "js/jardin.js",
-   "sha256": "e1f1d9947f11d0d8c576641afbb8b10b705590ec99fefec0c47407f79dceb433",
+   "sha256": "1948ee4ab51cd82f14462f360494f3a51f529e44054afda38d394030370ff2b8",
    "size": 24439
   },
   {
@@ -320,6 +343,11 @@
    "size": 5681
   },
   {
+   "path": "js/modele-plantes.js",
+   "sha256": "df7f03f811adf5aa4afccd0db4c5704e46a5af69d84785c57dffb10eee6c0423",
+   "size": 4795
+  },
+  {
    "path": "js/modele.js",
    "sha256": "03d7693916120fbe7b8065c44209ad07e22bdaf3238b292acb39ce17879bac9b",
    "size": 4570
@@ -336,18 +364,28 @@
   },
   {
    "path": "js/net.js",
-   "sha256": "e5c77d9312b2ab2cdcea11730bf8f61267570cc8d911a1d4d7ce2f17d101f994",
-   "size": 10101
+   "sha256": "451a727795d0ec3257f5df031367915965e3cd0ab561a90818bae1b432b0eff8",
+   "size": 10111
   },
   {
    "path": "js/pages.js",
-   "sha256": "eda2f124657e168b7dc647af16e6ba9f1ee849928eed8f640d16ee4e664413b5",
-   "size": 25869
+   "sha256": "28cb168e582ebff822d95ead4c988e4559bd5352d8a6f456e6972d296754d27b",
+   "size": 26460
   },
   {
    "path": "js/planning.js",
    "sha256": "73004e0b71de7a60ff1673f30e260f078cc529b79fc7d097d0c521e156819623",
    "size": 14651
+  },
+  {
+   "path": "js/plante-web.js",
+   "sha256": "8c8cf3315c089dfb6d44446ca22300adc345f4c4870710fdabcb12bf911548c7",
+   "size": 9904
+  },
+  {
+   "path": "js/plantes-moteur.js",
+   "sha256": "fc8c796d46044f3e93daa53fa3078fd78927809bf1ba5b1e2a89c272d2acf396",
+   "size": 6510
   },
   {
    "path": "js/plantnet-cle.js",
@@ -356,7 +394,7 @@
   },
   {
    "path": "js/pots.js",
-   "sha256": "49a0134a1571c69adeca168ecd248168a18d696742ea7ea1da3991917a935bff",
+   "sha256": "a126288e2e6db84143624786c19bcf59341fe1bcdfee967030eba4e3ea5e0167",
    "size": 13466
   },
   {
@@ -366,8 +404,8 @@
   },
   {
    "path": "js/search.js",
-   "sha256": "3c1708b8aeb06ebec585fd44cbfb7f2a48130dc68fcaa1b790e8843d5f90833a",
-   "size": 16481
+   "sha256": "729e55145591cbbd026561f71da98976f5c4acdcc4c2fba2f0ea60d20c89937b",
+   "size": 26782
   },
   {
    "path": "js/signaler.js",
