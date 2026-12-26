@@ -1,15 +1,13 @@
 {
- "version": "1.11.0",
- "versionCode": 20,
+ "version": "1.11.1",
+ "versionCode": 21,
  "date": "2026-12-26",
  "minNative": 1,
  "changes": [
-  "Reconnaissance par photo toute neuve : l'application reconnaît 1 569 plantes toute seule, sans internet et sans compte, avec une photo de comparaison.",
-  "Pas sûre du résultat ? Ajoutez une deuxième photo, ou dites si la plante est dans la maison ou dehors.",
-  "Recherche par nom refaite : plus de 1 700 plantes, avec leurs autres noms, même écrits avec une faute.",
-  "Si le nom n'est pas dans l'application, elle le cherche toute seule sur internet, et l'écran dit ce qu'elle est en train de faire.",
-  "Chaque plante a sa fiche, avec ses maladies, ses insectes et ses carences, et peut être ajoutée à vos pots.",
-  "Les résultats s'affichent juste sous la case de recherche."
+  "Nouveau dans les réglages : « Brancher l'IA ». Une fois branchée, elle reconnaît les plantes même sur une photo ancienne, floue ou mal cadrée.",
+  "« Ma plante est malade » reconnaît maintenant la plante, puis cherche ce qui ne va pas.",
+  "La lecture sans internet cadre toute seule sur la plante quand la photo est difficile.",
+  "La bulle de Feuille ne couvre plus le menu du bas."
  ],
  "files": [
   {
@@ -109,8 +107,8 @@
   },
   {
    "path": "css/style.css",
-   "sha256": "db70d261e9ad4af444a968473d7c46dd553ea74de3781b9628118927d67ee464",
-   "size": 16179
+   "sha256": "c5c5e6796118db67732d155478f9ccd8dfebf460b614e1702dab10f9464ffeeb",
+   "size": 16210
   },
   {
    "path": "data/comestibles.js",
@@ -209,8 +207,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "4338ae7d97e5de320c2545a323f80a23f36957055b86d410cceab754e900bb7a",
-   "size": 6348
+   "sha256": "857ab8c18b28714fb635b85c68f64642fcfbe61ca4a2ac077880365d1a7217b7",
+   "size": 6381
   },
   {
    "path": "js/ameliorations.js",
@@ -249,7 +247,7 @@
   },
   {
    "path": "js/config.js",
-   "sha256": "3047446601145c907e5dd980c605dcda9f18435ce4f59d495ac5c29a3090374e",
+   "sha256": "1e6ea8c8b5351b289db4518d6c4ff5f580c4c2cdbd1f8cae2144fb707fabcc50",
    "size": 1341
   },
   {
@@ -259,8 +257,8 @@
   },
   {
    "path": "js/diag.js",
-   "sha256": "b653f3c62b1f94556e0983cc1bc036b9964d234d6d20bdd3d06b988458e983b8",
-   "size": 29766
+   "sha256": "d8a3c66e09860e94e5ad2054f730a34a30fb90438dace3f79be5e99403e9b3e9",
+   "size": 34594
   },
   {
    "path": "js/dossier.js",
@@ -279,8 +277,8 @@
   },
   {
    "path": "js/feuille.js",
-   "sha256": "664e117d8567bcdcb5d4ec3f233abacb9b80ddca585b706eb2afbaf81e6a3c00",
-   "size": 59635
+   "sha256": "8c16b0295db841ed4082e3d2c83de0b391fae4d517aaf0954c8fa85fb6685645",
+   "size": 59702
   },
   {
    "path": "js/gemini.js",
@@ -293,9 +291,14 @@
    "size": 35877
   },
   {
+   "path": "js/ia.js",
+   "sha256": "7ce19a94de0f0b0412d5418768e9417ba7070bacf693d57db8e6907f98ff4d83",
+   "size": 19143
+  },
+  {
    "path": "js/identify.js",
-   "sha256": "82fba43162af85e3e1dec84c537b8a2cb2a04c28f3770026d54e3ee6c6b85c82",
-   "size": 21224
+   "sha256": "9fc2902f3a39e7ec2eb21577c15d750342b41c36665a78f6a23517e03d3d3d86",
+   "size": 24027
   },
   {
    "path": "js/insectes.js",
@@ -344,8 +347,8 @@
   },
   {
    "path": "js/modele-plantes.js",
-   "sha256": "df7f03f811adf5aa4afccd0db4c5704e46a5af69d84785c57dffb10eee6c0423",
-   "size": 4795
+   "sha256": "d686ed69597b87f69d3c466485fce5b4c3a4e36b53cc79a3c42af1d43edbb90b",
+   "size": 6692
   },
   {
    "path": "js/modele.js",
@@ -364,13 +367,13 @@
   },
   {
    "path": "js/net.js",
-   "sha256": "451a727795d0ec3257f5df031367915965e3cd0ab561a90818bae1b432b0eff8",
-   "size": 10111
+   "sha256": "952f8675e647e8d3bbcf028914203af5b8906c2cbe3e684687e13a89de15e99f",
+   "size": 10122
   },
   {
    "path": "js/pages.js",
-   "sha256": "28cb168e582ebff822d95ead4c988e4559bd5352d8a6f456e6972d296754d27b",
-   "size": 26460
+   "sha256": "cd5006c85a8488d1fe2b74995a1cd1584d83284ac3007ba50dc553d64f27beb9",
+   "size": 26949
   },
   {
    "path": "js/planning.js",
@@ -404,8 +407,8 @@
   },
   {
    "path": "js/search.js",
-   "sha256": "729e55145591cbbd026561f71da98976f5c4acdcc4c2fba2f0ea60d20c89937b",
-   "size": 26782
+   "sha256": "c54b5a1b318f90ec2f399a8739fb2358d59aefd5865865d3444859d8e5e1ad06",
+   "size": 27552
   },
   {
    "path": "js/signaler.js",
