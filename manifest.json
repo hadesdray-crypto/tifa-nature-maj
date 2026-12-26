@@ -1,13 +1,13 @@
 {
- "version": "1.11.1",
- "versionCode": 21,
+ "version": "1.12.0",
+ "versionCode": 22,
  "date": "2026-12-26",
  "minNative": 1,
  "changes": [
-  "Nouveau dans les réglages : « Brancher l'IA ». Une fois branchée, elle reconnaît les plantes même sur une photo ancienne, floue ou mal cadrée.",
-  "« Ma plante est malade » reconnaît maintenant la plante, puis cherche ce qui ne va pas.",
-  "La lecture sans internet cadre toute seule sur la plante quand la photo est difficile.",
-  "La bulle de Feuille ne couvre plus le menu du bas."
+  "Nouveau : parlez à Feuille. Dites « je veux connaître cette plante » : elle demande le nom, la trouve, puis demande si vous voulez l'arroser, la placer, la soigner…",
+  "Perdu ? « Demandez à Feuille » est en bas de chaque page : elle vous emmène au bon endroit.",
+  "Chaque fiche commence par « Que faire avec elle » : l'eau, la lumière, le froid, et ce qu'il faut faire ce mois-ci.",
+  "Le haut des pages prend moins de place."
  ],
  "files": [
   {
@@ -84,6 +84,11 @@
    "path": "css/m-net.css",
    "sha256": "ebf95025dc03ae74144bff0ae38f1b98aaaf7e3cb8d8592a5e94dabb52192ef3",
    "size": 1655
+  },
+  {
+   "path": "css/m-parler.css",
+   "sha256": "fe7fc7408a93a5f627fbe96b51c981047fcc8f5747d17d178468138c9e4b42e4",
+   "size": 1700
   },
   {
    "path": "css/m-planning.css",
@@ -207,8 +212,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "857ab8c18b28714fb635b85c68f64642fcfbe61ca4a2ac077880365d1a7217b7",
-   "size": 6381
+   "sha256": "6a6d9625303021cc85344838f2e29977800c3ef7642853970ea5034e0b3843ce",
+   "size": 6466
   },
   {
    "path": "js/ameliorations.js",
@@ -217,8 +222,8 @@
   },
   {
    "path": "js/app.js",
-   "sha256": "707f4333a1994cc261e91b120fad9e561cb1d989e992c75733d6ac7b9eca88c2",
-   "size": 7684
+   "sha256": "847079bdb1e5a0e84d6a76f79dd6fc274e74509759e045dbdda0a99ab0e8b9e5",
+   "size": 7754
   },
   {
    "path": "js/assiette.js",
@@ -227,8 +232,8 @@
   },
   {
    "path": "js/assistant.js",
-   "sha256": "b5511bad13a8f5a1756a4b70d9c432c754ea6aa5200bcff91e2cd7c8e8f6ff31",
-   "size": 46530
+   "sha256": "8259f4098450cda91977a0032dc55aaced569b7dd3e19a49ab1b4d2480b6ab46",
+   "size": 46968
   },
   {
    "path": "js/calculs.js",
@@ -247,7 +252,7 @@
   },
   {
    "path": "js/config.js",
-   "sha256": "1e6ea8c8b5351b289db4518d6c4ff5f580c4c2cdbd1f8cae2144fb707fabcc50",
+   "sha256": "88e6d44e8cbb839e152e6e562145e8357a6bd9dcd0f48ca295c4a1477e10db5d",
    "size": 1341
   },
   {
@@ -277,8 +282,8 @@
   },
   {
    "path": "js/feuille.js",
-   "sha256": "8c16b0295db841ed4082e3d2c83de0b391fae4d517aaf0954c8fa85fb6685645",
-   "size": 59702
+   "sha256": "576d0d910b0c052f70e54dc93838a9f06074ce37a67c768ce4f29d05e2601fab",
+   "size": 60420
   },
   {
    "path": "js/gemini.js",
@@ -292,8 +297,8 @@
   },
   {
    "path": "js/ia.js",
-   "sha256": "7ce19a94de0f0b0412d5418768e9417ba7070bacf693d57db8e6907f98ff4d83",
-   "size": 19143
+   "sha256": "e638c229662288b731af91b82b1c1626d95973c329d6097f71ebe31ffffb01b0",
+   "size": 20591
   },
   {
    "path": "js/identify.js",
@@ -372,8 +377,13 @@
   },
   {
    "path": "js/pages.js",
-   "sha256": "cd5006c85a8488d1fe2b74995a1cd1584d83284ac3007ba50dc553d64f27beb9",
-   "size": 26949
+   "sha256": "ba2c6ad1d0b72e1d5d76fe060f2f538d9bc5a93107ae3b029237818bba7378ee",
+   "size": 27596
+  },
+  {
+   "path": "js/parler.js",
+   "sha256": "2f96bcec93c357754d2141237fbce9b3edb9c3028973b881fd940054c19431a9",
+   "size": 34879
   },
   {
    "path": "js/planning.js",
@@ -407,8 +417,8 @@
   },
   {
    "path": "js/search.js",
-   "sha256": "c54b5a1b318f90ec2f399a8739fb2358d59aefd5865865d3444859d8e5e1ad06",
-   "size": 27552
+   "sha256": "4be6ca6123a678dc9dd7e91096f3a70dbc0646df0868b866f9e2607adebe3b3a",
+   "size": 28691
   },
   {
    "path": "js/signaler.js",
